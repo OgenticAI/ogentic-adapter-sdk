@@ -31,3 +31,6 @@ htmlcov/
 # OS
 .DS_Store
 Thumbs.db
+
+# Added by the OgenticAI factory kit sync (agent-factory)
+.claude/worktrees/
